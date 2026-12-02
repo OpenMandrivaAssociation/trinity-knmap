@@ -17,10 +17,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	An NMAP frontend for TDE
 Group:		Applications/Internet
-URL:		http://sourceforge.net/projects/knmap/
+URL:		https://sourceforge.net/projects/knmap/
 
 License:	GPLv2+
 
